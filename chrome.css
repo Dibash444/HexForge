@@ -1,0 +1,83 @@
+/* ==========================================================
+   HexForge - exact hex input + multi-color gradients for Zen
+   String prefs arrive as CSS vars: mod.hexforge.color1
+   becomes --mod-hexforge-color1 (dots -> hyphens).
+   An invalid hex is simply ignored by the browser.
+   ========================================================== */
+
+/* ---------- Solid color (count = 1) ---------- */
+@media (-moz-pref("mod.hexforge.enabled")) and (-moz-pref("mod.hexforge.count", "1")) {
+  :root {
+    --zen-main-browser-background: var(--mod-hexforge-color1) !important;
+    --zen-main-browser-background-toolbar: var(--mod-hexforge-color1) !important;
+  }
+}
+
+/* ---------- 2 color gradient ---------- */
+@media (-moz-pref("mod.hexforge.enabled")) and (-moz-pref("mod.hexforge.count", "2")) {
+  :root {
+    --zen-main-browser-background: linear-gradient(var(--mod-hexforge-angle, 135deg),
+      var(--mod-hexforge-color1), var(--mod-hexforge-color2)) !important;
+    --zen-main-browser-background-toolbar: var(--mod-hexforge-color1) !important;
+  }
+}
+
+/* ---------- 3 color gradient ---------- */
+@media (-moz-pref("mod.hexforge.enabled")) and (-moz-pref("mod.hexforge.count", "3")) {
+  :root {
+    --zen-main-browser-background: linear-gradient(var(--mod-hexforge-angle, 135deg),
+      var(--mod-hexforge-color1), var(--mod-hexforge-color2),
+      var(--mod-hexforge-color3)) !important;
+    --zen-main-browser-background-toolbar: var(--mod-hexforge-color1) !important;
+  }
+}
+
+/* ---------- 4 color gradient ---------- */
+@media (-moz-pref("mod.hexforge.enabled")) and (-moz-pref("mod.hexforge.count", "4")) {
+  :root {
+    --zen-main-browser-background: linear-gradient(var(--mod-hexforge-angle, 135deg),
+      var(--mod-hexforge-color1), var(--mod-hexforge-color2),
+      var(--mod-hexforge-color3), var(--mod-hexforge-color4)) !important;
+    --zen-main-browser-background-toolbar: var(--mod-hexforge-color1) !important;
+  }
+}
+
+/* ---------- 5 color gradient ---------- */
+@media (-moz-pref("mod.hexforge.enabled")) and (-moz-pref("mod.hexforge.count", "5")) {
+  :root {
+    --zen-main-browser-background: linear-gradient(var(--mod-hexforge-angle, 135deg),
+      var(--mod-hexforge-color1), var(--mod-hexforge-color2),
+      var(--mod-hexforge-color3), var(--mod-hexforge-color4),
+      var(--mod-hexforge-color5)) !important;
+    --zen-main-browser-background-toolbar: var(--mod-hexforge-color1) !important;
+  }
+}
+
+/* ---------- Make sure the app wrapper actually paints it ---------- */
+@media (-moz-pref("mod.hexforge.enabled")) {
+  #zen-main-app-wrapper {
+    background: var(--zen-main-browser-background) !important;
+  }
+}
+
+/* ---------- Optional: solid sidebar color ---------- */
+@media (-moz-pref("mod.hexforge.enabled")) and (-moz-pref("mod.hexforge.sidebaroverride")) {
+  #navigator-toolbox {
+    background: var(--mod-hexforge-sidebarcolor) !important;
+    --toolbar-bgcolor: var(--mod-hexforge-sidebarcolor) !important;
+  }
+  #zen-sidebar-top-buttons,
+  #TabsToolbar,
+  #zen-tabbox-wrapper {
+    background: transparent !important;
+  }
+}
+
+/* ---------- Optional: accent color ---------- */
+@media (-moz-pref("mod.hexforge.enabled")) and (-moz-pref("mod.hexforge.accentoverride")) {
+  :root {
+    --zen-primary-color: var(--mod-hexforge-accentcolor) !important;
+    --zen-colors-primary: var(--mod-hexforge-accentcolor) !important;
+    --toolbarbutton-icon-fill-attention: var(--mod-hexforge-accentcolor) !important;
+  }
+}

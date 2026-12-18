@@ -1,0 +1,89 @@
+[
+  {
+    "property": "mod.hexforge.enabled",
+    "label": "Enable HexForge",
+    "type": "checkbox",
+    "defaultValue": true
+  },
+  {
+    "property": "mod.hexforge.count",
+    "label": "Number of gradient colors (1 = solid color)",
+    "type": "dropdown",
+    "defaultValue": "2",
+    "options": [
+      { "label": "1 (solid)", "value": "1" },
+      { "label": "2", "value": "2" },
+      { "label": "3", "value": "3" },
+      { "label": "4", "value": "4" },
+      { "label": "5", "value": "5" }
+    ]
+  },
+  {
+    "property": "mod.hexforge.color1",
+    "label": "Color 1 (hex, e.g. #000000)",
+    "type": "string",
+    "defaultValue": "#000000",
+    "placeholder": "#000000"
+  },
+  {
+    "property": "mod.hexforge.color2",
+    "label": "Color 2 (hex)",
+    "type": "string",
+    "defaultValue": "#0a0a14",
+    "placeholder": "#0a0a14"
+  },
+  {
+    "property": "mod.hexforge.color3",
+    "label": "Color 3 (hex)",
+    "type": "string",
+    "defaultValue": "#141428",
+    "placeholder": "#141428"
+  },
+  {
+    "property": "mod.hexforge.color4",
+    "label": "Color 4 (hex)",
+    "type": "string",
+    "defaultValue": "#1e1e3c",
+    "placeholder": "#1e1e3c"
+  },
+  {
+    "property": "mod.hexforge.color5",
+    "label": "Color 5 (hex)",
+    "type": "string",
+    "defaultValue": "#28284f",
+    "placeholder": "#28284f"
+  },
+  {
+    "property": "mod.hexforge.angle",
+    "label": "Gradient angle (e.g. 135deg, 90deg, 180deg)",
+    "type": "string",
+    "defaultValue": "135deg",
+    "placeholder": "135deg"
+  },
+  {
+    "property": "mod.hexforge.sidebaroverride",
+    "label": "Override sidebar with its own solid color",
+    "type": "checkbox",
+    "defaultValue": false
+  },
+  {
+    "property": "mod.hexforge.sidebarcolor",
+    "label": "Sidebar color (hex)",
+    "type": "string",
+    "defaultValue": "#000000",
+    "placeholder": "#000000"
+  },
+  {
+    "property": "mod.hexforge.accentoverride",
+    "label": "Override accent color",
+    "type": "checkbox",
+    "defaultValue": false
+  },
+  {
+    "property": "mod.hexforge.accentcolor",
+    "label": "Accent color (hex)",
+    "type": "string",
+    "defaultValue": "#7c5cff",
+    "placeholder": "#7c5cff"
+  }
+]
